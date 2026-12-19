@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>rysk-tanaka/workflows#e87e4390ea75cefffa49d17da0f92ed55f9509c9", ":enablePreCommit"],
+  "extends": ["github>rysk-tanaka/workflows#c7aa9e418f4cac6a86cfb28655c4c929e7e84b9d", ":enablePreCommit"],
   "enabledManagers": ["cargo", "github-actions", "pre-commit", "custom.regex"],
   "packageRules": [
     {

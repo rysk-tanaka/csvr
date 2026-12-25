@@ -15,10 +15,10 @@ license = "MIT"
 
 [dependencies]
 csvr-core = { path = "crates/csvr-core" }
-gpui = { git = "https://github.com/zed-industries/zed.git", tag = "v1.27.0" }
+gpui = { git = "https://github.com/zed-industries/zed.git", tag = "v1.33.0" }
 # Without default features: `multithreaded` makes the browser build need nightly and cross-origin
 # isolation. It only affects gpui_web, so the native build is unchanged.
-gpui_platform = { git = "https://github.com/zed-industries/zed.git", tag = "v1.27.0", default-features = false, features = ["font-kit"] }
+gpui_platform = { git = "https://github.com/zed-industries/zed.git", tag = "v1.33.0", default-features = false, features = ["font-kit"] }
 futures-lite = "2.6.1"
 regex.workspace = true
 

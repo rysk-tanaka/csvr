@@ -13,7 +13,7 @@ jobs:
       pull-requests: write
       issues: write
       id-token: write
-    uses: rysk-tanaka/workflows/.github/workflows/claude-code-review.yml@aa775570e4ae2d9f58d2e4e9f7361b2819244a16 # main
+    uses: rysk-tanaka/workflows/.github/workflows/claude-code-review.yml@5e244972d800abcb372c1c9f49a9b6198df76250 # main
     with:
       track_progress: ${{ github.event.action != 'labeled' }}
     secrets:

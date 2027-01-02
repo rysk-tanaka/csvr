@@ -27,7 +27,7 @@ objc = "0.2"
 
 [target.'cfg(target_family = "wasm")'.dependencies]
 # Used directly to choose the CJK font fallback. Default features off for the same reason as above.
-gpui_web = { git = "https://github.com/zed-industries/zed.git", tag = "v1.27.0", default-features = false }
+gpui_web = { git = "https://github.com/zed-industries/zed.git", tag = "v1.34.0", default-features = false }
 wasm-bindgen = "0.2.130"
 wasm-bindgen-futures = "0.4.80"
 js-sys = "0.3.107"
